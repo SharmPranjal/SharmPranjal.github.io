@@ -2,14 +2,17 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description:
 nav: true
-nav_order: 6
-calendar: true
+nav_order: 3
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+**Graduate Student Instructor**, AEROSP 341: Aircraft Dynamics, University of Michigan (Prof. Vasileios Tzoumas) — _Winter 2027_
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+**Grader**, AEROSP 343: Spacecraft Dynamics, University of Michigan (Prof. Oliver Jia-Richards) — _2025 – present_
 
-{% include courses.liquid %}
+**Grader**, AEROSP 215: Solid Mechanics and Aerospace Structures, University of Michigan (Prof. Aaron W. Johnson) — _2025 – present_
+
+**Grader**, AEROSP 215: Solid Mechanics and Aerospace Structures, University of Michigan (Prof. Daniel Inman) — _Fall 2022_
+
+**Teaching Assistant**, Michigan Math Corps summer program — _Summer 2023_

@@ -1,115 +1,84 @@
 ---
 ---
 
-@string{aps = {American Physical Society,}}
+% =====================================================================
+% Pranjal Sharma -- publications for al-folio (_bibliography/papers.bib)
+% Replace the whole demo file with this one.
+% "selected = {true}" puts a paper on the About page.
+% =====================================================================
 
-@book{einstein1920relativity,
-  title     = {Relativity: the Special and General Theory},
-  author    = {Einstein, Albert},
-  year      = {1920},
-  publisher = {Methuen & Co Ltd},
-  html      = {relativity.html}
+% ---------------------------------------------------------------------
+% Under review
+% ---------------------------------------------------------------------
+
+@misc{sharma2026asyncheterogeneous,
+  abbr     = {TCNS},
+  title    = {Asynchronous Distributed Bandit Submodular Maximization with Heterogeneous Agents},
+  author   = {Sharma, Pranjal and Xu, Zirui and Tzoumas, Vasileios},
+  year     = {2026},
+  note     = {Under review, IEEE Transactions on Control of Network Systems},
+  selected = {true}
 }
 
-@book{einstein1956investigations,
+@misc{sharma2026optimistic,
+  abbr        = {ACC},
+  title       = {Optimistic Distributed Submodular Coordination with Applications to Multi-Target Tracking with Multiple Robots},
+  author      = {Sharma, Pranjal and Navsalkar, Atharva and Xu, Zirui and Tzoumas, Vasileios},
+  year        = {2026},
+  month       = {oct},
+  note        = {Under review, American Control Conference (ACC 2027)},
+  arxiv       = {2610.19417},
+  pdf         = {https://arxiv.org/pdf/2610.19417},
+  abstract    = {We provide a distributed online algorithm for multi-agent submodular coordination in bandit environments, i.e., environments whose evolution is unknown a priori and may even adapt to the agents' actions. We are motivated by multi-robot tasks such as target tracking, where the optimal actions change over time and the agents must track them rather than a single fixed optimum. To address such problems, we provide the Optimistic Distributed Online Greedy (O-DOG) algorithm, that leverages predictions about the environment's behavior and improves regret guarantees. The agents select actions simultaneously over arbitrary, possibly time-varying, network topologies, and each agent acts optimistically, i.e., leveraging predictions of its upcoming rewards, e.g., from forecasts of the targets' motion and of its neighbors' actions. We bound O-DOG's tracking regret in terms of the agents' prediction error and the bound never exceeds its prediction-free counterpart. Particularly, it is sublinear even when the optimal action changes at every time step, provided the predictions are accurate enough. We further quantify the suboptimality due to decentralization as a function of the network structure, and show that accurate predictions accelerate convergence. We validate O-DOG in simulated multi-robot target tracking.},
   bibtex_show = {true},
-  title       = {Investigations on the Theory of the Brownian Movement},
-  author      = {Einstein, Albert},
-  year        = {1956},
-  publisher   = {Courier Corporation},
-  preview     = {brownian-motion.gif}
+  selected    = {true}
 }
 
-@article{einstein1950meaning,
-  abbr        = {AJP},
+% ---------------------------------------------------------------------
+% Preprint
+% ---------------------------------------------------------------------
+
+@misc{sharma2026asyncdelays,
+  abbr        = {arXiv},
+  title       = {Asynchronous Distributed Bandit Submodular Maximization under Heterogeneous Communication Delays},
+  author      = {Sharma, Pranjal and Xu, Zirui and Tzoumas, Vasileios},
+  year        = {2026},
+  month       = {apr},
+  note        = {arXiv preprint (in preparation)},
+  arxiv       = {2604.06430},
+  pdf         = {https://arxiv.org/pdf/2604.06430},
+  abstract    = {We study asynchronous distributed decision-making for scalable multi-agent bandit submodular maximization. We are motivated by distributed information-gathering tasks in unknown environments and under heterogeneous inter-agent communication delays. To enable scalability despite limited communication delays, existing approaches restrict each agent to coordinate only with its one-hop neighbors. But these approaches assume homogeneous communication delays among the agents and a synchronous global clock. In practice, however, delays are heterogeneous, and agents operate with mismatched local clocks. That is, each agent does not receive information from all neighbors at the same time, compromising decision-making. In this paper, we provide an asynchronous coordination algorithm to overcome the challenges. We establish a provable approximation guarantee against the optimal synchronized centralized solution, where the suboptimality gap explicitly depends on communication delays and clock mismatches. The bounds also depend on the topology of each neighborhood, capturing the effect of distributed decision-making via one-hop-neighborhood messages only. The clock-mismatch penalty is expressed through a bounded oscillation of the reward in the execution times, which, unlike a Lipschitz condition, is available for discrete-valued rewards such as target monitoring. We validate the approach through numerical simulations on multi-camera target monitoring through the lenses of two different reward structures and simulation setups.},
   bibtex_show = {true},
-  title       = {The meaning of relativity},
-  author      = {Einstein, Albert and Taub, AH},
-  journal     = {American Journal of Physics},
-  volume      = {18},
-  number      = {6},
-  pages       = {403--404},
-  year        = {1950},
-  publisher   = {American Association of Physics Teachers}
+  selected    = {true}
 }
 
-@article{PhysRev.47.777,
-  abbr              = {PhysRev},
-  title             = {Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?},
-  author            = {Einstein*†, A. and Podolsky*, B. and Rosen*, N.},
-  abstract          = {In a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete.},
-  journal           = {Phys. Rev.},
-  location          = {New Jersey},
-  volume            = {47},
-  issue             = {10},
-  pages             = {777--780},
-  numpages          = {0},
-  year              = {1935},
-  month             = {May},
-  publisher         = aps,
-  doi               = {10.1103/PhysRev.47.777},
-  url               = {https://link.aps.org/doi/10.1103/PhysRev.47.777},
-  html              = {https://journals.aps.org/pr/abstract/10.1103/PhysRev.47.777},
-  pdf               = {example_pdf.pdf},
-  altmetric         = {248277},
-  dimensions        = {true},
-  google_scholar_id = {qyhmnyLat1gC},
-  video             = {https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ},
-  additional_info   = {. *More Information* can be [found here](https://github.com/alshedivat/al-folio/)},
-  annotation        = {* Example use of superscripts<br>† Albert Einstein},
-  selected          = {true},
-  inspirehep_id     = {3255}
+% ---------------------------------------------------------------------
+% Published (undergraduate research, MARVeLus project)
+% ---------------------------------------------------------------------
+
+@article{chen2024synchronous,
+  abbr        = {ICFP},
+  title       = {Synchronous Programming with Refinement Types},
+  author      = {Chen, Jiawei and Vargas de Mendonça, José Luiz and Ayele, Bereket and Bekele, Bereket Ngussie and Jalili, Shayan and Sharma, Pranjal and Wohlfeil, Nicholas and Zhang, Yicheng and Jeannin, Jean-Baptiste},
+  journal     = {Proceedings of the ACM on Programming Languages},
+  volume      = {8},
+  number      = {ICFP},
+  pages       = {938--972},
+  year        = {2024},
+  doi         = {10.1145/3674657},
+  html        = {https://doi.org/10.1145/3674657},
+  arxiv       = {2406.06221},
+  bibtex_show = {true}
 }
 
-@article{einstein1905molekularkinetischen,
-  title     = {{\"U}ber die von der molekularkinetischen Theorie der W{\"a}rme geforderte Bewegung von in ruhenden Fl{\"u}ssigkeiten suspendierten Teilchen},
-  author    = {Einstein, A.},
-  journal   = {Annalen der physik},
-  volume    = {322},
-  number    = {8},
-  pages     = {549--560},
-  year      = {1905},
-  publisher = {Wiley Online Library}
-}
-
-@article{einstein1905movement,
-  abbr    = {Ann. Phys.},
-  title   = {Un the movement of small particles suspended in statiunary liquids required by the molecular-kinetic theory 0f heat},
-  author  = {Einstein, A.},
-  journal = {Ann. Phys.},
-  volume  = {17},
-  pages   = {549--560},
-  year    = {1905}
-}
-
-@article{einstein1905electrodynamics,
-  title  = {On the electrodynamics of moving bodies},
-  author = {Einstein, A.},
-  year   = {1905}
-}
-
-@article{einstein1905photoelectriceffect,
-  bibtex_show = {true},
-  abbr        = {Ann. Phys.},
-  title       = {{{\"U}ber einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt}},
-  author      = {Albert Einstein},
-  abstract    = {This is the abstract text.},
-  journal     = {Ann. Phys.},
-  volume      = {322},
-  number      = {6},
-  pages       = {132--148},
-  year        = {1905},
-  doi         = {10.1002/andp.19053220607},
-  award       = {Albert Einstein receveid the **Nobel Prize in Physics** 1921 *for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect*},
-  award_name  = {Nobel Prize}
-}
-
-@book{przibram1967letters,
-  bibtex_show = {true},
-  title       = {Letters on wave mechanics},
-  author      = {Einstein, Albert and Schrödinger, Erwin and Planck, Max and Lorentz, Hendrik Antoon and Przibram, Karl},
-  year        = {1967},
-  publisher   = {Vision},
-  preview     = {wave-mechanics.gif},
-  abbr        = {Vision}
+@inproceedings{chen2022synchronous,
+  abbr        = {FTSCS},
+  title       = {Synchronous Programming and Refinement Types in Robotics: From Verification to Implementation},
+  author      = {Chen, Jiawei and Vargas de Mendonça, José Luiz and Jalili, Shayan and Ayele, Bereket and Bekele, Bereket Ngussie and Qu, Zhemin and Sharma, Pranjal and Shiferaw, Tigist and Zhang, Yicheng and Jeannin, Jean-Baptiste},
+  booktitle   = {ACM SIGPLAN Workshop on Formal Techniques for Safety-Critical Systems (FTSCS)},
+  pages       = {68--79},
+  year        = {2022},
+  doi         = {10.1145/3563822.3568015},
+  html        = {https://doi.org/10.1145/3563822.3568015},
+  bibtex_show = {true}
 }
