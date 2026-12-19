@@ -33,3 +33,11 @@ My goal is to develop **scalable methods for learning and coordination in multi-
 Before my Ph.D., I completed my B.S.E. and M.S.E. in Aerospace Engineering at Michigan, where I worked on electrospray thruster inference, low-thrust trajectories, and verified robot software.
 
 **Research interests:** multi-agent systems · distributed intelligence · distributed coordination and learning · scalable multi-agent learning · online learning and bandits · submodular optimization
+
+### Teaching
+
+- **Graduate Student Instructor**, AEROSP 341: Aircraft Dynamics, University of Michigan (Prof. Vasileios Tzoumas) — _Winter 2027_
+- **Grader**, AEROSP 343: Spacecraft Dynamics, University of Michigan (Prof. Oliver Jia-Richards) — _Fall 2025_
+- **Grader**, AEROSP 215: Solid Mechanics and Aerospace Structures, University of Michigan (Prof. Aaron W. Johnson) — _Fall 2025_
+- **Grader**, AEROSP 215: Solid Mechanics and Aerospace Structures, University of Michigan (Prof. Daniel Inman) — _Fall 2022_
+- **Teaching Assistant**, Michigan Math Corps summer program — _Summer 2023_
