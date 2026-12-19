@@ -32,4 +32,4 @@ My goal is to develop **scalable methods for learning and coordination in multi-
 
 Before my Ph.D., I completed my B.S.E. and M.S.E. in Aerospace Engineering at Michigan, where I worked on electrospray thruster inference, low-thrust trajectories, and verified robot software.
 
-**Research interests:** multi-agent systems · distributed intelligence · distributed coordination and learning · scalable multi-agent learning · online learning and bandits · submodular optimization · learning with predictions · multi-robot systems · coordination among AI agents
+**Research interests:** multi-agent systems · distributed intelligence · distributed coordination and learning · scalable multi-agent learning · online learning and bandits · submodular optimization
