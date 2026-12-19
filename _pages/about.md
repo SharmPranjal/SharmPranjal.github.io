@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. Student, Aerospace Engineering · <a href='https://umich.edu/'>University of Michigan, Ann Arbor</a>
+subtitle: Incoming Ph.D. Student, Aerospace Engineering · <a href='https://umich.edu/'>University of Michigan, Ann Arbor</a>
 
 profile:
   align: right
@@ -33,7 +33,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. student in Aerospace Engineering at the University of Michigan, working with [Prof. Vasileios Tzoumas](https://vasileiostzoumas.com/) in the Intelligent Robotics and Autonomy Lab. I study how teams of agents can learn and coordinate when no single agent has the full picture.
+I am an incoming Ph.D. student in Aerospace Engineering at the University of Michigan, working with [Prof. Vasileios Tzoumas](https://vasileiostzoumas.com/) in the Intelligent Robotics and Autonomy Lab. I study how teams of agents can learn and coordinate when no single agent has the full picture.
 
 My goal is to develop **scalable methods for learning and coordination in multi-agent systems**, and more broadly to understand **distributed intelligence**: how a team of agents that each sense, learn and decide locally can act intelligently as a whole. I use tools from online learning, optimization and control theory, and I am interested in carrying the results to robotics and AI systems at large. [More about my research →](/research/)
 

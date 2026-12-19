@@ -12,11 +12,10 @@
 % ---------------------------------------------------------------------
 
 @misc{sharma2026asyncheterogeneous,
-  abbr     = {TCNS},
   title    = {Asynchronous Distributed Bandit Submodular Maximization with Heterogeneous Agents},
   author   = {Sharma, Pranjal and Xu, Zirui and Tzoumas, Vasileios},
   year     = {2026},
-  note     = {Under review, IEEE Transactions on Control of Network Systems},
+  note     = {In preparation for IEEE Transactions on Control of Network Systems},
   selected = {true}
 }
 
@@ -44,7 +43,7 @@
   author      = {Sharma, Pranjal and Xu, Zirui and Tzoumas, Vasileios},
   year        = {2026},
   month       = {apr},
-  note        = {arXiv preprint (in preparation)},
+  note        = {Preprint, in preparation for the IEEE Conference on Decision and Control (CDC 2027)},
   arxiv       = {2604.06430},
   pdf         = {https://arxiv.org/pdf/2604.06430},
   abstract    = {We study asynchronous distributed decision-making for scalable multi-agent bandit submodular maximization. We are motivated by distributed information-gathering tasks in unknown environments and under heterogeneous inter-agent communication delays. To enable scalability despite limited communication delays, existing approaches restrict each agent to coordinate only with its one-hop neighbors. But these approaches assume homogeneous communication delays among the agents and a synchronous global clock. In practice, however, delays are heterogeneous, and agents operate with mismatched local clocks. That is, each agent does not receive information from all neighbors at the same time, compromising decision-making. In this paper, we provide an asynchronous coordination algorithm to overcome the challenges. We establish a provable approximation guarantee against the optimal synchronized centralized solution, where the suboptimality gap explicitly depends on communication delays and clock mismatches. The bounds also depend on the topology of each neighborhood, capturing the effect of distributed decision-making via one-hop-neighborhood messages only. The clock-mismatch penalty is expressed through a bounded oscillation of the reward in the execution times, which, unlike a Lipschitz condition, is available for discrete-valued rewards such as target monitoring. We validate the approach through numerical simulations on multi-camera target monitoring through the lenses of two different reward structures and simulation setups.},
