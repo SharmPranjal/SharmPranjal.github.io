@@ -28,7 +28,7 @@ latest_posts:
 
 I am a Ph.D. student in Aerospace Engineering at the University of Michigan, working with [Prof. Vasileios Tzoumas](https://vasileiostzoumas.com/) in the Intelligent Robotics and Autonomy Lab. I study how teams of agents can learn and coordinate when no single agent has the full picture.
 
-My goal is to develop **scalable methods for learning and coordination in multi-agent systems**, and more broadly to understand **distributed intelligence**: how a team of agents that each sense, learn and decide locally can act intelligently as a whole. I use tools from online learning, optimization and control theory, and I am interested in carrying the results to multi-robot systems and to teams of AI agents. [More about my research →](/research/)
+My goal is to develop **scalable methods for learning and coordination in multi-agent systems**, and more broadly to understand **distributed intelligence**: how a team of agents that each sense, learn and decide locally can act intelligently as a whole. I use tools from online learning, optimization and control theory, and I am interested in carrying the results to robotics and AI systems at large. [More about my research →](/research/)
 
 Before my Ph.D., I completed my B.S.E. and M.S.E. in Aerospace Engineering at Michigan, where I worked on electrospray thruster inference, low-thrust trajectories, and verified robot software.
 
